@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro de Cliente</title><style>
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+/* Menú */
+nav {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Contenedor del formulario */
+.container {
+    width: 400px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Inputs */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #007BFF;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+textarea {
+    resize: none;
+}
+
+/* Botones */
+.btn-group {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn-submit {
+    background: #28a745;
+    color: white;
+}
+
+.btn-submit:hover {
+    background: #218838;
+}
+
+.btn-reset {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-reset:hover {
+    background: #c82333;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.footer a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+</style></head><body><nav>
+    <a href="index.html">Inicio</a> |
+        <a href="productos.html">Productos</a> |
+        <a href="servicios.html">Servicios</a> |
+        <a href="contactos.html">contactos</a>
+</nav><div class="container">
+    <h1>Ficha de registro del cliente</h1>
+    <p>Ingrese sus datos para formar parte de nuestros clientes</p><form>
+    <label>Nombre completo</label>
+    <input type="text" required>
+
+    <label>DNI</label>
+    <input type="text" required>
+
+    <label>Teléfono</label>
+    <input type="text">
+
+    <label>Dirección</label>
+    <input type="text">
+
+    <label>Correo electrónico</label>
+    <input type="email">
+
+    <label>Género</label>
+    <select>
+        <option>Masculino</option>
+        <option>Femenino</option>
+        <option>Otro</option>
+    </select>
+
+    <label>Comentarios</label>
+    <textarea rows="3"></textarea>
+
+    <div class="btn-group">
+        <button type="submit" class="btn-submit">Registrar Cliente</button>
+        <button type="reset" class="btn-reset">Limpiar</button>
+    </div>
+</form>
+
+<div class="footer">
+    <p>Síguenos en redes:</p>
+    <a href="#">Facebook</a> |
+    <a href="#">Instagram</a> |
+    <a href="#">WhatsApp</a>
+
+    <p>Forma de pago: Yape | Plin</p>
+    <p>© 2026 Chris-Market</p>
+</div>
+
+</div></body>
+</html>

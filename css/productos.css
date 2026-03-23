@@ -1,0 +1,36 @@
+@font-face {
+    font-family:"losevkacharon";
+    src: url('/fuentes/IosevkaCharon-Bold.ttf')format(truetype);
+}
+@font-face {
+    font-family:"losevkacharon";
+    src: url('/fuentes/IosevkaCharon-Light.ttf')format(truetype);
+}
+@font-face {
+    font-family:"losevkacharon";
+    src: url('/fuentes/IosevkaCharon-Regular.ttf')format(truetype);
+}
+
+body{
+    background-color: rgb(221, 216, 216);
+    font-family: losevkacharon;
+    font-weight: 400;
+}
+.encabezado{
+    font-family: losevkacharon;
+    font-weight: 700;
+    background-color: rgb(157, 150, 199);
+
+}
+
+
+#h2{
+    font-family: losevkacharon;
+    font-size: 300;
+    background-color: azure;
+}
+
+footer{
+    background-color: rgb(26, 25, 25);
+    color: white;
+}
